@@ -289,14 +289,15 @@ details.more h4{margin:18px 0 8px;font-size:18px}
 </div></section>
 
 <style>
-.kb-hero{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:21/7;min-height:240px;background:linear-gradient(135deg,#e8eefc,#d7e1f5);box-shadow:var(--sh);margin-bottom:28px}
+.kb-hero{position:relative;width:100%;border-radius:26px;overflow:hidden;aspect-ratio:21/7;min-height:240px;background:linear-gradient(135deg,#e8eefc,#d7e1f5);box-shadow:var(--sh);margin:0 0 28px}
 .kb-hero img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
-.kb-hero span{position:absolute;left:24px;top:22px;background:#fff;border-radius:99px;padding:12px 26px;font-size:clamp(22px,2.4vw,30px);font-weight:900;box-shadow:var(--sh);display:flex;gap:12px;align-items:center}
+.kb-hero span{position:absolute;left:clamp(12px,2vw,24px);top:clamp(12px,2vw,22px);background:#fff;border-radius:99px;padding:12px 26px;font-size:clamp(22px,2.4vw,30px);font-weight:900;box-shadow:var(--sh);display:flex;gap:12px;align-items:center}
 .kb-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
 .kb-bar button{font:inherit;font-size:17px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:8px 20px;min-height:46px;cursor:pointer}
 .kb-bar button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .kb-bar small{margin-inline-start:auto;color:var(--mut);font-size:15.5px}
 .kb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+@media(max-width:640px){.kb-hero span{font-size:20px;padding:8px 16px}}
 @media(max-width:1000px){.kb{grid-template-columns:repeat(4,minmax(280px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.kcol{scroll-snap-align:start}}
 .kcol{background:#fff;border-radius:22px;padding:20px 18px;box-shadow:var(--sh);border:1px solid var(--line);min-height:160px;transition:background .2s}
 .kcol.over{background:#eef4ff}

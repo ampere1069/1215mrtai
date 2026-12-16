@@ -48,7 +48,7 @@ header.s .cta{background:var(--brand);color:#fff}
 </style>
 <header id="hd" class="s"><div class="w">
 <a class="logo" href="#top"><i>E&amp;M</i><span>智慧品質管理</span></a>
-<nav class="menu" id="menu"><a href="#plan">計畫</a><a href="#quality">品質</a><a href="#supplier">專案</a><a href="#evm">進度</a><a href="#alert">預警</a><a href="#time">藍圖</a><a href="#sec">資安</a><a href="#dash">戰情室</a><a href="#board">看板</a><a href="#ai">AI</a></nav>
+<nav class="menu" id="menu"><a href="#plan">計畫</a><a href="#quality">品質</a><a href="#supplier">專案</a><a href="#evm">進度</a><a href="#alert">預警</a><a href="#time">藍圖</a><a href="#sec">資安</a><a href="#dash">戰情室</a><a href="#board">看板</a><a href="#apps">應用</a><a href="#ai">AI</a></nav>
 <a class="cta" href="#dash">看品質戰情室</a>
 </div></header>
 
@@ -336,6 +336,61 @@ details.more h4{margin:18px 0 8px;font-size:18px}
 .steps em{font-style:normal;font-family:var(--num);font-weight:800;font-size:15px;color:#fff;background:var(--grad);border-radius:99px;padding:2px 12px}
 .steps b{display:block;font-size:19px;margin:12px 0 4px}.steps span{font-size:15.5px;color:var(--mut)}
 </style>
+<style>
+.apps-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.apps-nav a{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--sh);text-decoration:none;color:var(--ink);transition:transform .25s,border-color .25s}
+.apps-nav a:hover{transform:translateY(-4px);border-color:var(--brand)}
+.apps-nav b{display:block;font-size:19px}.apps-nav span{font-size:15px;color:var(--mut)}
+.apps-nav i{font-style:normal;font-family:var(--num);font-weight:800;color:var(--brand);font-size:15px;letter-spacing:.08em}
+.demo{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:#fff4dd;color:#92400e;font-size:14px;font-weight:700;vertical-align:middle}
+.pic.wide{aspect-ratio:16/10}
+@media(max-width:900px){.apps-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec" id="apps"><div class="w">
+<div class="head"><span class="eye">延伸應用</span><h2 class="h2">同一套方法，用在四個日常管理場景</h2><p class="sum">資料進表、自動統計、異常預警，複製到問卷、滿意度、庫存與客訴。</p></div>
+<div class="apps-nav">
+<a href="#survey"><i>A1</i><b>問卷調查統計</b><span>回收即統計</span></a>
+<a href="#csat"><i>A2</i><b>客戶滿意度分析</b><span>找出業主在意的事</span></a>
+<a href="#stock"><i>A3</i><b>倉庫盤點與庫存</b><span>帳實相符、低水位預警</span></a>
+<a href="#complaint"><i>A4</i><b>客訴分析</b><span>NCR 與稽核缺失合併看</span></a>
+</div>
+</div></section>
+<section class="sec alt" id="survey"><div class="w">
+<div class="feat">
+<div><span class="eye">A1｜問卷調查統計</span><h2 class="h2">問卷回收當天，統計就出來</h2><p class="sum">線上表單取代紙本，開放題由 AI 歸納重點，人工只做確認。<span class="demo">示意資料</span></p>
+<div class="kpis"><div><b class="n">86%</b><span>回收率</span></div><div><b class="n">412 份</b><span>有效問卷</span></div><div><b class="n">半天</b><span>彙整時間（原 3 天）</span></div></div></div>
+<figure class="pic wide"><img src="img/survey.jpg" alt="問卷回收與統計" onerror="this.remove()"></figure>
+</div>
+<div class="flow"><div><b>發放</b><span>Forms 線上問卷</span></div><div><b>收集</b><span>Power Automate 自動彙整</span></div><div><b>統計</b><span>Excel／Power BI 圖表</span></div><div><b>歸納</b><span>Copilot 整理開放題</span></div></div>
+<div class="charts"><div class="panel"><h3>各部門回收率</h3><p class="c">目標 80%｜工務部未達標</p><div class="cv"><canvas id="cs1"></canvas></div></div><div class="panel"><h3>題項滿意分布</h3><p class="c">五等級量表，百分比</p><div class="cv"><canvas id="cs2"></canvas></div></div></div>
+</div></section>
+<section class="sec" id="csat"><div class="w">
+<div class="feat rev">
+<div><span class="eye">A2｜客戶滿意度統計分析</span><h2 class="h2">業主最在意的，是回覆速度</h2><p class="sum">以「重要度 × 滿意度」找出優先改善項目，按季追蹤趨勢。<span class="demo">示意資料</span></p>
+<div class="kpis"><div><b class="n">4.1</b><span>整體滿意度（滿分 5）</span></div><div><b class="n" style="color:var(--al)">3.4</b><span>回覆時效滿意度</span></div><div><b class="n">2 項</b><span>優先改善構面</span></div></div></div>
+<figure class="pic wide"><img src="img/satisfaction.jpg" alt="客戶滿意度檢討" onerror="this.remove()"></figure>
+</div>
+
+<div class="charts"><div class="panel"><h3>季度滿意度趨勢</h3><p class="c">虛線為目標 4.2</p><div class="cv"><canvas id="cc1"></canvas></div></div><div class="panel"><h3>各構面重要度與滿意度</h3><p class="c">差距最大者優先改善</p><div class="cv"><canvas id="cc2"></canvas></div></div></div>
+</div></section>
+<section class="sec alt" id="stock"><div class="w">
+<div class="feat">
+<div><span class="eye">A3｜倉庫盤點及庫存管理</span><h2 class="h2">帳實相符，低水位自動提醒</h2><p class="sum">條碼盤點即時回寫，ABC 分類決定盤點頻率，低於安全庫存自動通知採購。<span class="demo">示意資料</span></p>
+<div class="kpis"><div><b class="n">98.6%</b><span>帳實相符率</span></div><div><b class="n" style="color:var(--al)">12 項</b><span>低於安全庫存</span></div><div><b class="n">7.8%</b><span>呆滯料占比</span></div></div></div>
+<figure class="pic wide"><img src="img/inventory.jpg" alt="倉庫條碼盤點" onerror="this.remove()"></figure>
+</div>
+
+<div class="charts"><div class="panel"><h3>ABC 分類（依金額）</h3><p class="c">A 類 15% 料號占 70% 金額</p><div class="cv"><canvas id="ck1"></canvas></div></div><div class="panel"><h3>重點料號庫存水位</h3><p class="c">紅色為低於安全庫存</p><div class="cv"><canvas id="ck2"></canvas></div></div></div>
+</div></section>
+<section class="sec" id="complaint"><div class="w">
+<div class="feat rev">
+<div><span class="eye">A4｜客訴分析（NCR、稽核缺失）</span><h2 class="h2">三種來源，一張表追到結案</h2><p class="sum">客訴、NCR、內外部稽核缺失統一編碼，同類問題合併看根因與再發。<span class="demo">示意資料</span></p>
+<div class="kpis"><div><b class="n">156 件</b><span>年度案件數</span></div><div><b class="n" style="color:var(--al)">18%</b><span>重複發生率</span></div><div><b class="n">24 天</b><span>平均結案天數</span></div></div></div>
+<figure class="pic wide"><img src="img/complaint.jpg" alt="客訴與缺失分析" onerror="this.remove()"></figure>
+</div>
+
+<div class="charts"><div class="panel"><h3>來源 × 問題類型</h3><p class="c">施工類在三種來源都最多</p><div class="cv"><canvas id="cp1"></canvas></div></div><div class="panel"><h3>每月開立與結案件數</h3><p class="c">結案追不上開立即預警</p><div class="cv"><canvas id="cp2"></canvas></div></div></div>
+</div></section>
 <section class="sec alt" id="ai"><div class="w">
 <div class="feat">
 <div><span class="eye">AI 應用規劃｜對應 iPAS</span><h2 class="h2">不訓練模型，也能讓 AI 上工</h2><p class="sum">AI 負責整理與起草，工程師負責判斷與簽核。</p>
@@ -630,6 +685,23 @@ const spi=[.9,.9,.88,.84,.83,.83],cpi=[.9,.9,.9,.88,.87,.88];
 mk('c62',{type:'line',data:{labels:mo,datasets:[{label:'SPI',data:spi,borderColor:C.r,backgroundColor:C.r},{label:'CPI',data:cpi,borderColor:C.b,backgroundColor:C.b},{label:'警示 0.85',data:flat(.85,6),borderColor:C.r,...dash},{label:'正常 0.95',data:flat(.95,6),borderColor:C.g,...dash}]},options:{scales:{y:{min:.75,max:1}}}});
 const sys=['號誌','供電','通訊','月台門','環控','其他機電'],sd=[32,26,24,20,18,15];
 mk('c63',{type:'bar',data:{labels:sys,datasets:[{type:'bar',label:'平均送審天數',data:sd,backgroundColor:sd.map(v=>v>21?C.r:v>=20?C.y:C.b)},{type:'line',label:'目標 21 天',data:flat(21,6),borderColor:C.k,...dash}]}});
+
+// ---- 延伸應用（示意資料）----
+const dp=['工務','品保','採購','機電','行政'];
+mk('cs1',{type:'bar',data:{labels:dp,datasets:[{type:'bar',label:'回收率 %',data:[72,95,88,90,84],backgroundColor:[72,95,88,90,84].map(v=>v<80?C.y:C.b)},{type:'line',label:'目標 80%',data:flat(80,5),borderColor:C.k,...dash}]},options:{scales:{y:{min:0,max:100}}}});
+const lk=['非常不滿意','不滿意','普通','滿意','非常滿意'],lc=['#dc2626','#fca5a5','#cbd5e1','#7dd3fc','#1746d1'];
+const lq={'教育訓練':[2,6,22,48,22],'作業程序':[3,10,30,42,15],'系統工具':[6,14,32,36,12],'跨部門溝通':[5,15,35,33,12]};
+mk('cs2',{type:'bar',data:{labels:Object.keys(lq),datasets:lk.map((n,i)=>({label:n,data:Object.values(lq).map(a=>a[i]),backgroundColor:lc[i]}))},options:{indexAxis:'y',scales:{x:{stacked:true,max:100},y:{stacked:true}}}});
+mk('cc1',{type:'line',data:{labels:['2025 Q4','2026 Q1','2026 Q2','2026 Q3','2026 Q4'],datasets:[{label:'整體滿意度',data:[3.7,3.8,3.9,4.0,4.1],borderColor:C.b,backgroundColor:'rgba(23,70,209,.12)',fill:true},{label:'目標 4.2',data:flat(4.2,5),borderColor:C.g,...dash}]},options:{scales:{y:{min:3,max:5}}}});
+const cd=['施工品質','進度掌握','文件送審','回覆時效','工安管理'];
+mk('cc2',{type:'bar',data:{labels:cd,datasets:[{label:'重要度',data:[4.7,4.5,4.2,4.6,4.4],backgroundColor:'#cbd5e1'},{label:'滿意度',data:[4.3,3.9,3.6,3.4,4.2],backgroundColor:[4.3,3.9,3.6,3.4,4.2].map((v,i)=>[4.7,4.5,4.2,4.6,4.4][i]-v>=.6?C.r:C.b)}]},options:{scales:{y:{min:0,max:5}}}});
+mk('ck1',{type:'bar',data:{labels:['A 類','B 類','C 類'],datasets:[{type:'bar',label:'料號占比 %',data:[15,30,55],backgroundColor:'#cbd5e1'},{type:'bar',label:'金額占比 %',data:[70,22,8],backgroundColor:C.b}]},options:{scales:{y:{min:0,max:100}}}});
+const it=['號誌繼電器','光纖跳線','斷路器','UPS 電池','接地銅排','端子台'],oh=[40,120,18,10,65,300],ss=[50,100,25,12,40,200];
+mk('ck2',{type:'bar',data:{labels:it,datasets:[{type:'bar',label:'庫存量（相對值）',data:oh.map((v,i)=>Math.round(v/ss[i]*100)),backgroundColor:oh.map((v,i)=>v<ss[i]?C.r:C.c)},{type:'line',label:'安全庫存 = 100',data:flat(100,6),borderColor:C.k,...dash}]},options:{scales:{y:{min:0}}}});
+const ct=['施工','文件','材料','測試','工安'];
+mk('cp1',{type:'bar',data:{labels:ct,datasets:[{label:'業主客訴',data:[14,9,5,4,6],backgroundColor:C.r},{label:'NCR',data:[30,12,16,10,4],backgroundColor:C.b},{label:'內部稽核',data:[8,10,3,4,5],backgroundColor:C.c},{label:'外部稽核',data:[4,6,2,2,2],backgroundColor:C.y}]},options:{scales:{x:{stacked:true},y:{stacked:true}}}});
+const mo2=['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+mk('cp2',{type:'line',data:{labels:mo2,datasets:[{label:'開立',data:[12,15,11,14,16,13,18,12,10,13,11,11],borderColor:C.r},{label:'結案',data:[10,12,13,12,13,14,13,15,14,12,13,12],borderColor:C.g}]},options:{scales:{y:{min:0}}}});
 mk('c71',{type:'bar',data:{labels:['重複缺失率','送審逾期率'],datasets:[{label:'現況',data:[18.4,16.2],backgroundColor:'#fca5a5'},{label:'初期目標',data:[16.6,15.4],backgroundColor:'#93c5fd'},{label:'中期目標',data:[14.7,12.2],backgroundColor:C.b}]},options:{scales:{y:{title:{display:true,text:'%'}}}}});
 const kp=[['報表製作',40,60],['資料彙整',50,70],['NCR 結案天數',9.8,24.9],['重複缺失率',9.8,20.1],['送審逾期率',4.9,24.7],['稽核準備',15,40]];
 mk('c72',{type:'bar',data:{labels:kp.map(k=>k[0]),datasets:[{label:'初期 %',data:kp.map(k=>k[1]),backgroundColor:'#93c5fd'},{label:'中期 %',data:kp.map(k=>k[2]),backgroundColor:C.b}]},options:{indexAxis:'y'}});
